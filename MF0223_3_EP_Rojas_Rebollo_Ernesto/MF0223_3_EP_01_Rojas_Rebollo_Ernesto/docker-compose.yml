@@ -1,0 +1,15 @@
+services:
+  srv_dev_XX:
+    image: ubuntu:22.04
+    container_name: srv_dev_XX
+    command: sleep infinity
+    volumes:
+      - datos_devXX:/home
+    networks:
+      - net_dev_XX
+
+volumes:
+  datos_devXX:
+
+networks:
+  net_dev_XX:
